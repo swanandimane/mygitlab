@@ -1,0 +1,15 @@
+Rider: sarthak
+From: mumbai
+To: airport
+Amount: 250
+------------------
+Rider: sahil
+From: airport
+To: mall
+Amount: 300
+------------------
+Rider: arjun
+From: office
+To: cafe
+Amount: 500
+------------------
